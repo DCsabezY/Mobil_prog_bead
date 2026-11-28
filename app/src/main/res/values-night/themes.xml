@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.GepNaplo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zold_200</item>
+        <item name="colorPrimaryVariant">@color/zold_700</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/sarga_300</item>
+        <item name="colorSecondaryVariant">@color/sarga_300</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+</resources>

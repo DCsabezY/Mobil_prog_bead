@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">GépNapló</string>
+
+    <!-- Közös gombok -->
+    <string name="mentes">Mentés</string>
+    <string name="megse">Mégse</string>
+    <string name="torles">Törlés</string>
+    <string name="szerkesztes">Szerkesztés</string>
+    <string name="visszavonas">Visszavonás</string>
+
+    <!-- Gépek -->
+    <string name="uj_gep">Új gép</string>
+    <string name="gep_szerkesztese">Gép szerkesztése</string>
+    <string name="fab_uj_gep">Új gép hozzáadása</string>
+    <string name="ures_gepek">Még nincs gép rögzítve.\nAdd hozzá az elsőt a + gombbal.</string>
+    <string name="gep_torles_cim">Gép törlése</string>
+    <string name="gep_torles_uzenet">Biztosan törlöd ezt a gépet: %1$s?\nA hozzá tartozó %2$d karbantartási bejegyzés is törlődik.</string>
+    <string name="hint_nev">Név (pl. John Deere 6120M)</string>
+    <string name="hint_tipus">Típus (pl. traktor, kombájn)</string>
+    <string name="hint_uzemora">Üzemóra</string>
+    <string name="hint_intervallum">Szervizintervallum (üzemóra)</string>
+    <string name="uzemora_ertek">%1$s üzemóra</string>
+    <string name="karbantartasok_szama">%1$d karbantartás</string>
+
+    <!-- Szerviz-állapot -->
+    <string name="szerviz_esedekes">Szerviz esedékes</string>
+    <string name="szerviz_nincs_adat">Még nincs rögzített karbantartás</string>
+    <string name="szerviz_hatra">Következő szerviz: %1$s óránál (%2$s óra van hátra)</string>
+    <string name="szerviz_lejart">Szerviz lejárt: %1$s órával túllépve</string>
+
+    <!-- Karbantartások -->
+    <string name="uj_karbantartas">Új karbantartás</string>
+    <string name="karbantartas_szerkesztese">Karbantartás szerkesztése</string>
+    <string name="fab_uj_karbantartas">Új karbantartás hozzáadása</string>
+    <string name="ures_karbantartasok">Ehhez a géphez még nincs karbantartás rögzítve.</string>
+    <string name="karbantartas_torolve">Karbantartás törölve</string>
+    <string name="hint_datum">Dátum</string>
+    <string name="hint_leiras">Leírás (pl. olajcsere, szűrők)</string>
+    <string name="hint_koltseg">Költség</string>
+    <string name="karbantartas_uzemora">%1$s üzemóránál</string>
+    <string name="ossz_koltseg">Összes költség: %1$s</string>
+
+    <!-- Hibaüzenetek -->
+    <string name="hiba_kotelezo">Kötelező mező</string>
+    <string name="hiba_szam">Adj meg egy nem negatív egész számot</string>
+    <string name="hiba_pozitiv">Adj meg egy pozitív egész számot</string>
+</resources>

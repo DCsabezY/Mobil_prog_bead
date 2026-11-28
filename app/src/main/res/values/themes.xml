@@ -1,0 +1,15 @@
+<resources>
+    <!--
+        NoActionBar: a toolbart a layoutban helyezzük el (mint a mintában), így az edge-to-edge
+        megjelenítésnél mi kezeljük a status bar alatti helyet.
+        A név ékezet nélküli, mert a stílusnévből R.style mezőnév lesz.
+    -->
+    <style name="Theme.GepNaplo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zold_500</item>
+        <item name="colorPrimaryVariant">@color/zold_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/sarga_600</item>
+        <item name="colorSecondaryVariant">@color/sarga_300</item>
+        <item name="colorOnSecondary">@color/black</item>
+    </style>
+</resources>
